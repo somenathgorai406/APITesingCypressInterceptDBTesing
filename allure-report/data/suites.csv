@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1460","75. Mock HTTP Responses for generating Stub Data to test edge","74_75. Mock HTTP Responses for generating Stub Data to test edge","Wed Oct 15 09:39:35 IST 2025","passed","Wed Oct 15 09:39:37 IST 2025","","","",""
+"","1116","76. Integration Testing with Frontend & Backend Response Validation","76. Integration Testing with Frontend & Backend Response Validation","Wed Oct 15 09:39:45 IST 2025","passed","Wed Oct 15 09:39:46 IST 2025","","","",""
+"","2185","84. Save JWT in LocalStorage to Skip Login Page","84: JWT Session","Wed Oct 15 09:40:00 IST 2025","passed","Wed Oct 15 09:40:03 IST 2025","","","",""
+"","561","My FirstTest case","My Second Test Suite","Wed Oct 15 09:40:07 IST 2025","broken","Wed Oct 15 09:40:08 IST 2025","","","",""
+"","1543","78 Mocking HTTP Requests for Security Scenarios","78 Mocking HTTP Requests for Security Scenarios","Wed Oct 15 09:39:53 IST 2025","failed","Wed Oct 15 09:39:55 IST 2025","","","",""
+"","305","My FirstTest case","My Second Test Suite","Wed Oct 15 09:40:11 IST 2025","broken","Wed Oct 15 09:40:11 IST 2025","","","",""
